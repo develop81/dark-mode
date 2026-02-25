@@ -1,0 +1,88 @@
+@use './variables.scss' as *;
+
+
+.contact  {
+  //  height: 100vh;
+  //  margin: 0;
+  // padding: 0;
+  // min-height: 100vh;
+  // height: 500px;
+  margin-top: 130px;
+// display:flex;
+text-align: center;
+gap: 2em;
+
+h1 {
+    color: $text-color;
+    font-size: 5em;
+    margin-bottom: 0.5em;
+  }
+
+  .appel {
+    color: rgb(0, 255, 26);
+    font-size: 2em;
+    font-weight: bold;
+    // margin-bottom: 2em;
+  }
+  
+  .courriel {
+    color: red;
+    font-size: 2em;
+    font-weight: bold;
+    // margin-bottom: 2em;
+  }
+
+  h2 {
+    color: $text-color;
+    font-size: 3.5em;
+  }
+
+  .phone {
+    color: $text-color;
+    font-size: 2em;
+    margin-bottom: 2em;
+  }
+
+  // a {
+  //   // color: aquamarine;
+  //   font-size: 41px;
+  //   font-family: 'Shrikhand', cursive;
+  //   cursor: pointer;
+  //   text-decoration: none;
+  //   // background: transparent;
+  //   border: 0;
+  //   margin: 0;
+  //   outline: 0;
+  //   padding: 0;
+  //   // vertical-align: baseline;
+  // }
+
+
+// .contactButton  {
+//   padding: 1px 20px;
+//   background: $background-contact-button;
+//   color: $color-3;
+//   border: none;
+//   border-radius: 10px;
+//   cursor: pointer;
+// }
+
+// .mailto-button:hover {
+//             background: $button-mailto-hover; /* Couleur de fond quand on survole */
+//         }
+
+  // .div-ul {
+  //   list-style: none;
+
+  //   ul {
+  //     font-size: 21px;
+  //     list-style: none;
+  //     //  pointer-events: auto;
+
+  //     li {
+  //       list-style: none;
+  //     }
+  //   }
+  // }
+
+}

@@ -1,0 +1,138 @@
+@use 'variables' as *;
+
+// .home {
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//     justify-content: center;
+//     min-height: 100vh;
+//     background-color: var(--background-color);
+//     color: var(--text-color);
+//     transition: background-color 0.3s ease, color 0.3s ease;
+
+//     h1 {
+//         margin-bottom: 50px;
+    
+//             font-size: 3.2em;
+//             line-height: 1.1;
+        
+//     }
+
+//     .button-container {
+//         // display: flex;
+//         gap: 100px;
+//         margin-top: 200px;
+//         background-color: green;
+//     }
+// }
+// a {
+//     font-weight: 500;
+//     color: #646cff;
+//     text-decoration: inherit;
+// }
+
+// a:hover {
+//     color: #535bf2;
+// }
+
+// body {
+//     margin: 0;
+//     display: flex;
+//     place-items: center;
+//     min-width: 320px;
+//     min-height: 100vh;
+// }
+.containerHome {
+    background: rgb(137, 137, 198);
+     height: 100vh;
+h1 {
+    font-size: 6.2em;
+    line-height: 1.1;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+    display: flex;
+}
+
+p {
+    font-size: 3.2rem; 
+    font-weight: bold;
+    font-style: italic;
+    letter-spacing: 0.025em;
+    line-height: 1.5;
+
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-bottom: 20px;
+    text-align: center;
+
+}
+// .containeur {
+//     display: flex;
+//     gap: 100px;
+//     margin-top: 20px;
+//     background-color: green;
+//     justify-content: center;
+
+
+// }
+.light {
+    background-color: $primary;
+    color: $tertiary;
+    // background-color: #0000ff;
+}
+
+.dark {
+    // background-color: $secondary;
+    // color: primary;
+    background-color: $tertiary;
+    color: $orange-700;
+}
+
+}
+
+
+
+// h1 {
+//     font-size: 3
+
+//     .2em;
+//     line-height: 1.1;
+// }
+
+// button {
+//     border-radius: 8px;
+//     border: 1px solid transparent;
+//     padding: 0.6em 1.2em;
+//     font-size: 1em;
+//     font-weight: 500;
+//     font-family: inherit;
+//     background-color: #1a1a1a;
+//     cursor: pointer;
+//     transition: border-color 0.25s;
+// }
+
+// button:hover {
+//     border-color: #646cff;
+// }
+
+// button:focus,
+// button:focus-visible {
+//     outline: 4px auto -webkit-focus-ring-color;
+// }
+
+// @media (prefers-color-scheme: light) {
+//     :root {
+//         color: #213547;
+//         background-color: #ffffff;
+//     }
+
+//     a:hover {
+//         color: #747bff;
+//     }
+
+//     button {
+//         background-color: #f9f9f9;
+//     }
+// }

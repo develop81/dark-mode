@@ -1,0 +1,17 @@
+@use './variables' as*;
+
+.main {
+  // padding: 1em 6em;
+  // min-height: calc(100vh - 280px);
+  min-height: 100vh;
+  width: 100%;
+
+
+// height: 100vh;
+color: aquamarine;
+background-color: black;
+
+  // @media (max-width: 950px) {
+  //   padding-inline: 1.25em;
+  // }
+}

@@ -1,0 +1,88 @@
+@use './variables'as*;
+
+
+.fond {
+  // display: block;
+  // height: 100%;
+  // display: flex;
+  height: 100vh;
+  width: 100vw;
+  // background-image: url(src/assets/arbre.jpg);
+  // background-color: rgb(196, 255, 216);
+  background-repeat: no-repeat;
+  background-size: cover;
+  // background-position: center center;
+  background-position: fixed fixed;
+  // position: fixed;
+  // position: absolute;
+  background-position: center;
+// box-shadow: inset 0 0 0 2000px  rgba( 0, 0, 0, 0.2);
+  filter: brightness(0.7);
+// @media (max-width: 950px) {
+//   // background-image: url(src/assets/arbre.jpg);
+//   height: 100%; 
+//   width: 100%;
+  
+// }
+  .error {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: $text-color1;
+    align-items: center;
+//     position: relative;
+// z-index: 2;
+    @media (max-width: 950px) {
+      padding-bottom: 40em;
+    }
+
+    h1 {
+      // display: block;
+      font-size: 18em;
+      padding-top: 5px;
+      font-weight: 700;
+      line-height: 64%;
+      margin-bottom: 98px;
+
+      @media (max-width: 950px) {
+        padding-top: 10px;
+        font-size: 6em;
+      }
+    }
+
+    h2 {
+      justify-content: center;
+      text-align: center;
+      font-size: 2.25em;
+      font-weight: 500;
+      vertical-align: 100px;
+
+      @media (max-width: 950px) {
+        font-size: 18px;
+        font-weight: 500;
+        text-align: center;
+        line-height: 142.6%;
+        /* 25.668px */
+      }
+    }
+.error-link {
+  color: red;
+  font-size: 1.5em;
+}
+    a {
+      font-size: 24px;
+      color: rgb(25, 215, 25) ;
+      font-weight: 500;
+      // text-decoration: underline;
+      text-decoration: none;
+      padding-top: 15px;
+
+      @media (max-width: 950px) {
+        font-size: 14px;
+        font-weight: 500;
+        font-style: normal;
+        color: $text-color1;
+      }
+    }
+  }
+  }

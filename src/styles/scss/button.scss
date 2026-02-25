@@ -1,0 +1,102 @@
+@use 'variables' as *;
+
+.conteneurButton {
+    padding: 25px 25px;
+    // width: 1px ;
+    // height: 5px;
+    border-radius: 50%;
+    // cursor: pointer;
+    // font-size: 16px;
+    border: solid rgb(30, 210, 87);
+    background: rgb(208, 103, 103);
+    transition: all 0.5s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.2rem;
+    margin: 1em;
+    // font-family: $font-family-3;
+.text {
+    font-family: $font-family-3;
+    // width: 5px;
+    // height: 5px;
+    font-size: 2.5em;
+    // position: absolute;
+    top: 50px;
+    // left: 50px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(243, 219, 6);
+    background: rgb(61, 61, 199);
+    border-radius: 50px;
+    cursor: pointer;
+    border: solid rgb(30, 210, 87);
+    
+&:hover {
+    background-color:rgb(149, 149, 200);
+    border: solid rgb(227, 231, 31);
+    // color: rgb(35, 166, 75);
+     color: linear-gradient(135deg, #f34079 40%, #fc894d);
+}
+
+&:active {
+    transform: translateY(4px);
+    background-color:rgb(200, 149, 181);
+    border: solid rgb(64, 194, 105);
+    color: linear-gradient(135deg, #f34079 40%, #fc894d);
+    box-shadow: 2px 2px 40px #f6fc4d;
+}
+
+&:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;    
+    background-color:rgb(149, 200, 161);
+    border: solid rgb(24, 84, 43);
+    color: rgb(210, 30, 78);
+}
+}
+    // &.primary {
+    //     background-color: var(--primary-button-background);
+    //     color: var(--primary-button-text);
+    //     border: 1px solid var(--primary-button-border);
+
+    //     &:hover {
+    //         background-color: var(--primary-button-hover-background);
+    //     }
+    // }
+// span {
+    
+   img {
+color: #c9199a;
+    background-color: rgb(22, 137, 45);
+    // size: 2em;
+    width: 0.5em;
+    height: 1em;
+    // \00263C :red;
+    }
+// }
+//     &.secondary {
+//         background-color: var(--secondary-button-background);
+//         color: var(--secondary-button-text);
+//         border: 1px solid var(--secondary-button-border);
+
+//         &:hover {
+//             background-color: var(--secondary-button-hover-background);
+//         }
+//     }
+// }
+
+.light {
+    background-color: $primary;
+    // color: $tertiary;
+    // background-color: #0000ff;
+}
+
+.dark {
+    // background-color: $secondary;
+    // color: primary;
+    background-color: $tertiary;
+    color: $orange-700;
+}
+}

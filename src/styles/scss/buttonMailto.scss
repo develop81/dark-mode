@@ -1,0 +1,35 @@
+@use 'variables' as *;
+
+.containeurMailto {
+  display: flex;
+  justify-content: center;
+  color: greenyellow;
+  background-color: rgb(226, 140, 35);
+  height: 10em;
+  width: 10em;
+  margin-top: -7px;
+  border-radius: 10px;
+   cursor: pointer;
+
+
+   .containeurMailto:hover {
+     background: $background-contactLink-hover;
+     /* Couleur de fond quand on survole */
+}  
+} 
+// @use './variables.scss'as *;
+
+// .buttonMailto {
+//   padding: 1px 20px;
+//   color: $background-contactLink;
+//   color: $color-white;
+//   border: none;
+//   border-radius: 25em;
+//   cursor: pointer;
+
+
+//   .mailto-button:hover {
+//     background: $background-contactLink-hover;
+//     /* Couleur de fond quand on survole */
+//   }
+// }

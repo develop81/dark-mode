@@ -1,0 +1,43 @@
+// @use '../styles/abstracts/colors' as *;
+@use '../styles/scss/variables'as *;
+
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+
+  h1 {
+    columns: $white;
+
+    // columns: #ffffff;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    list-style-type: none;
+    font-weight: bold;
+    cursor: pointer;
+    // color: $white;
+    color: red;
+
+    li {
+      margin: 1em;
+    }
+  }
+}
+
+.light {
+  background-color: $primary;
+  color: $tertiary;
+  // background-color: #0000ff;
+}
+
+.dark {
+  background-color: $secondary;
+  // color: primary;
+  // background-color: $tertiary;
+  color: $orange-700;
+}

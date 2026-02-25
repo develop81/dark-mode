@@ -1,0 +1,89 @@
+@use 'variables'as *;
+
+.footer {
+    background-color: $text-color-2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 208px;
+    width: 100%;
+    left: 0;
+    //  @media (max-width: 950px) {
+    //     margin-top: 62px;
+    //     // color: red;
+    //   }
+
+    .footer-logo {
+        height: 40px;
+        margin-top: 40px;
+
+        // filter: brightness(80);
+        @media (max-width: 950px) {
+            margin-top: 62px;
+            // color: red;
+        }
+    }
+
+    .footer-text {
+        font-size: 24px;
+        margin-top: 35px;
+        font-weight: 300;
+        text-align: center;
+        line-height: 192.6%;
+        /* 19.964px */
+        color: $text-color-3;
+        filter: brightness(20);
+        border-bottom: $color-6;
+
+        @media (max-width: 950px) {
+            font-size: 12px;
+            margin-top: 30px;
+            line-height: 142.6%;
+            /* 19.964px */
+        }
+    }
+}
+
+// .containerFooter {
+//     // background-color: #0d1216;
+//     // color: white;
+//     // padding-top: 3rem;
+//     // padding-bottom: 4rem;
+//     // font-size: .85em;
+//     // font-weight: bold;
+//     // text-align: center;
+//     // margin-top: auto;
+
+//     display: flex;
+//     flex-direction: row;
+//     justify-content: space-around;
+//     align-items: center;
+//     background-color: rgb(234, 158, 202);
+//     border: solid red 0.5em;
+
+//     h1 {
+//         font-size: 4rem;
+//         font-weight: bold;
+//         margin-bottom: 1rem;
+//         color: aqua;
+//     }
+
+//     p {
+//         line-height: 1.5;
+//         font-size: 1em;
+//         color: rgb(212, 184, 149);
+//     }
+
+//     .light {
+//         background-color: red;
+//         color: $tertiary;
+//         // background-color: #0000ff;
+//     }
+
+//     .dark {
+//         // background-color: $secondary;
+//         // color: primary;
+//         background-color: $tertiary;
+//         color: $orange-700;
+//     }
+// }
